@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="188" height="32" viewBox="0 0 188 32" role="img" aria-labelledby="title">
+  <title id="title">Ryan P. Walsh</title>
+  <rect x=".5" y=".5" width="187" height="31" rx="4" fill="#0b0c09" stroke="#645338"/>
+  <path d="M13 9h4v14h-4z" fill="#ed7166"/>
+  <path d="M20 9h4v14h-4z" fill="#85bc7a"/>
+  <path d="M27 9h4v14h-4z" fill="#e2bc66"/>
+  <text x="43" y="21" fill="#e2bc66" font-family="system-ui, sans-serif" font-size="14" font-weight="600" letter-spacing=".45">Ryan P. Walsh</text>
+</svg>
